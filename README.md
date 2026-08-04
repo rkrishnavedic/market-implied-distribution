@@ -4,7 +4,12 @@
 
 A quantitative finance library for constructing implied volatility smiles, calibrating parametric volatility models, recovering option-implied risk-neutral probability distributions, and validating numerical methods used in option analytics.
 
-![AAPL SVI vs Interpolation Stability](assets/aapl_svi_vs_interpolation.png)
+### Theoretical Benchmark vs. Real Market Density
+
+| Black-Scholes Assumption (Theoretical Log-Normal) | Real Market Recovery (SVI + Breeden-Litzenberger) |
+| :---: | :---: |
+| ![BS LogNormal Density](assets/log_normal_distribution.png) | ![TSLA SVI Density](assets/tsla_risk_neutral_density.png) |
+| Constant $\sigma$: Pure log-normal distribution. | Market $\sigma(K)$ Smile: Captures downside skew and fat left tail. |
 
 ---
 
